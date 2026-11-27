@@ -27,5 +27,5 @@
 
 ## Connect With Me
 
-- LinkedIn: https://github.com/mahajanpiyush273-art/mahajanpiyush273-art
+- LinkedIn:https://www.linkedin.com/in/piymahajan/
 - Email: mahajanpiyush273@gmail.com
